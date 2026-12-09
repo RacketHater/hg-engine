@@ -1500,7 +1500,7 @@ void BattleController_CheckConfusion(struct BattleSystem *bsys, struct BattleStr
         // ctx->battlemon[attacker].condition2 -= 1;
         if ((attacker & 1) == 0 || ctx->battlemon[attacker].condition2 & STATUS2_CONFUSION) {
             // modernised to 33%
-            if (FALSE && BattleRand(bsys) % 3 != 0) {
+            if (FALSE && BattleRand(bsys) % 3 != 0 || GetBattlerAbility(ctx, attacker) == ABILITY_TANGLED_FEET) {
 #else
     if (ctx->battlemon[attacker].condition2 & STATUS2_CONFUSION) {
         ctx->battlemon[attacker].condition2 -= 1;

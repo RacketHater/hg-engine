@@ -130,6 +130,27 @@ const u16 TriageMovesList[] = {
     MOVE_WISH,
 };
 
+const u16 LightMovesList[] = {
+    MOVE_FLASH_CANNON,
+    MOVE_DAZZLING_GLEAM,
+    MOVE_AURORA_BEAM,
+    MOVE_PRISMATIC_LASER,
+    MOVE_PHOTON_GEYSER,
+    MOVE_LIGHT_OF_RUIN,
+    MOVE_LUSTER_PURGE,
+    MOVE_FLASH,
+    MOVE_MORNING_SUN,
+    MOVE_MOONLIGHT,
+    MOVE_POWER_GEM,
+    MOVE_LIGHT_SCREEN,
+    MOVE_SOLAR_BEAM,
+    MOVE_SOLAR_BLADE,
+    MOVE_FLASH_CANNON,
+    MOVE_CONFUSE_RAY,
+    MOVE_MIRROR_SHOT,
+    MOVE_SIGNAL_BEAM,
+};
+
 const u16 BallAndBombMoveList[] = {
     MOVE_ACID_SPRAY,
     MOVE_AURA_SPHERE,
@@ -949,6 +970,13 @@ BOOL LONG_CALL CalcAccuracy(void *bw, struct BattleStruct *sp, int attacker, int
             accuracyModifier = QMul_RoundUp(accuracyModifier, UQ412__1_3);
         }
 
+        // Keen Eye
+
+        if ((attacker == sp->rawSpeedNonRNGClientOrder[i])
+            && (atk_ability == ABILITY_KEEN_EYE)) {
+            accuracyModifier = QMul_RoundUp(accuracyModifier, UQ412__1_2);
+        }
+
         // Victory Star - 4506/4096 for each Victory Star
 
         if (((attacker == sp->rawSpeedNonRNGClientOrder[i]) && atk_ability == ABILITY_VICTORY_STAR)
@@ -1721,6 +1749,16 @@ void LONG_CALL CalcPriorityAndQuickClawCustapBerry(void *bsys, struct BattleStru
             for (i = 0; i < NELEMS(TriageMovesList); i++) {
                 if (TriageMovesList[i] == move) {
                     priority = priority + 3;
+                    break;
+                }
+            }
+        }
+
+        // NEW: handle Illuminate
+        if (GetBattlerAbility(ctx, client) == ABILITY_ILLUMINATE) {
+            for (i = 0; i < NELEMS(LightMovesList); i++) {
+                if (LightMovesList[i] == move) {
+                    priority = priority + 1;
                     break;
                 }
             }

@@ -682,17 +682,24 @@ int UNUSED CalcBaseDamageInternal(struct BattleSystem *bw, struct BattleStruct *
                     continue;
                 }
 
-                // handle Normalize - 20% boost if a Normal type move is used (and it changes types to Normal too)
+                // handle Normalize - 50% (old: 20%) boost if a Normal type move is used (and it changes types to Normal too)
                 if (AttackingMon.ability == ABILITY_NORMALIZE && movetype == TYPE_NORMAL) {
-                    basePowerModifier = QMul_RoundUp(basePowerModifier, UQ412__1_2);
+                    basePowerModifier = QMul_RoundUp(basePowerModifier, UQ412__1_5);
                     continue;
                 }
             }
 
-            // handle Iron Fist
+            // handle Iron Fist (ex-value: 20%)
             if ((AttackingMon.ability == ABILITY_IRON_FIST)
                 && IsElementInArray(PunchingMoveTable, (u16 *)&moveno, NELEMS(PunchingMoveTable), sizeof(PunchingMoveTable[0]))) {
-                basePowerModifier = QMul_RoundUp(basePowerModifier, UQ412__1_2);
+                basePowerModifier = QMul_RoundUp(basePowerModifier, UQ412__1_5);
+                continue;
+            }
+
+            // handle new Ability BOOMBOX
+            if ((AttackingMon.ability == ABILITY_BOOMBOX)
+            && IsMoveSoundBased(moveno)) {
+                basePowerModifier = QMul_RoundUp(basePowerModifier, UQ412__1_5);
                 continue;
             }
 
@@ -1277,10 +1284,16 @@ int UNUSED CalcBaseDamageInternal(struct BattleSystem *bw, struct BattleStruct *
 
             // handle Light Ball
             if ((AttackingMon.item_held_effect == HOLD_EFFECT_PIKA_SPATK_UP)
-                && (AttackingMon.species == SPECIES_PIKACHU)
+                && (AttackingMon.species == SPECIES_PIKACHU || AttackingMon.species == SPECIES_PICHU)
                 // it’s not a Ditto/Smeargle/Mew Transformed into the species
                 && !(AttackingMon.condition2 & STATUS2_TRANSFORM)) {
                 attackModifier = QMul_RoundUp(attackModifier, UQ412__2_0);
+            }
+            if ((AttackingMon.item_held_effect == HOLD_EFFECT_PIKA_SPATK_UP)
+                && (AttackingMon.species == SPECIES_RAICHU)
+                // it’s not a Ditto/Smeargle/Mew Transformed into the species
+                && !(AttackingMon.condition2 & STATUS2_TRANSFORM)) {
+                attackModifier = QMul_RoundUp(attackModifier, UQ412__1_8);
             }
         }
     }

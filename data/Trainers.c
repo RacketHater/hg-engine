@@ -106,7 +106,7 @@ const TrainerData sTrainerData[] = {
     },
 
     [4] = {
-        .name = "Wade",
+        .name = "Kenton",
         .data = {
             .trainerType = TRAINER_DATA_TYPE_NOTHING,
             .trainerClass = TRAINERCLASS_BUG_CATCHER,
@@ -118,36 +118,22 @@ const TrainerData sTrainerData[] = {
             {
                 .ivs = 0,
                 .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 2,
-                .species = SPECIES_CATERPIE,
-                .ballSeal = 0,
-            },
-            {
-                .ivs = 0,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 2,
-                .species = SPECIES_CATERPIE,
-                .ballSeal = 0,
-            },
-            {
-                .ivs = 0,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
                 .level = 3,
-                .species = SPECIES_WEEDLE,
+                .species = SPECIES_SPINARAK,
                 .ballSeal = 0,
             },
             {
                 .ivs = 0,
                 .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 2,
-                .species = SPECIES_CATERPIE,
+                .level = 4,
+                .species = SPECIES_LEDYBA,
                 .ballSeal = 0,
             },
         },
         .text = {
             {
                 .type = TRMSG_INTRO,
-                .text = "I caught a bunch of Pokémon.\\nLet me battle with you!\\r",
+                .text = "Bug Pokémon are the coolest, right?\\nLet me battle with you!\\r",
             },
             {
                 .type = TRMSG_LOSE,
@@ -165,148 +151,7 @@ const TrainerData sTrainerData[] = {
     },
 
     [5] = {
-        .name = "Victoria",
-        .data = {
-            .trainerType = TRAINER_DATA_TYPE_NOTHING,
-            .trainerClass = TRAINERCLASS_BEAUTY,
-            .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
-            .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = SINGLE_BATTLE,
-        },
-        .party = {
-            {
-                .ivs = 10,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_2,
-                .level = 9,
-                .species = SPECIES_SENTRET,
-                .ballSeal = 0,
-            },
-            {
-                .ivs = 10,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_2,
-                .level = 13,
-                .species = SPECIES_SENTRET,
-                .ballSeal = 0,
-            },
-            {
-                .ivs = 10,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_2,
-                .level = 16,
-                .species = SPECIES_SENTRET,
-                .ballSeal = 0,
-            },
-        },
-        .text = {
-            {
-                .type = TRMSG_INTRO,
-                .text = "Oh, you are a cute little Trainer!\\nI like you, but I won’t hold back!\\r",
-            },
-            {
-                .type = TRMSG_LOSE,
-                .text = "Let’s see...\\nOops, it’s over?\\n",
-            },
-            {
-                .type = TRMSG_AFTER,
-                .text = "Wow, you must be good to beat me!\\nKeep it up!\\n",
-            },
-        },
-    },
-
-    [6] = {
-        .name = "Keith",
-        .data = {
-            .trainerType = TRAINER_DATA_TYPE_NOTHING,
-            .trainerClass = TRAINERCLASS_POLICEMAN,
-            .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
-            .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE | F_EXPERT_ATTACKS,
-            .battleType = SINGLE_BATTLE,
-        },
-        .party = {
-            {
-                .ivs = 0,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 17,
-                .species = SPECIES_GROWLITHE,
-                .ballSeal = 0,
-            },
-        },
-        .text = {
-            {
-                .type = TRMSG_INTRO,
-                .text = "What’s with you?\\nWhat are you doing?\\r",
-            },
-            {
-                .type = TRMSG_LOSE,
-                .text = "You don’t have to worry about the night\\nwhen you’re with strong Pokémon.\\n",
-            },
-            {
-                .type = TRMSG_AFTER,
-                .text = "The group stealing other people’s\\nPokémon seems to be growing lately.\\fYou should be careful, too.\\n",
-            },
-        },
-    },
-
-    [7] = {
-        .name = "Irwin",
-        .data = {
-            .trainerType = TRAINER_DATA_TYPE_NOTHING,
-            .trainerClass = TRAINERCLASS_JUGGLER,
-            .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
-            .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = SINGLE_BATTLE,
-        },
-        .party = {
-            {
-                .ivs = 0,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 2,
-                .species = SPECIES_VOLTORB,
-                .ballSeal = 0,
-            },
-            {
-                .ivs = 0,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_2,
-                .level = 6,
-                .species = SPECIES_VOLTORB,
-                .ballSeal = 0,
-            },
-            {
-                .ivs = 0,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 10,
-                .species = SPECIES_VOLTORB,
-                .ballSeal = 0,
-            },
-            {
-                .ivs = 0,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_2,
-                .level = 14,
-                .species = SPECIES_VOLTORB,
-                .ballSeal = 0,
-            },
-        },
-        .text = {
-            {
-                .type = TRMSG_INTRO,
-                .text = "Behold my dexterity and grace!\\r",
-            },
-            {
-                .type = TRMSG_LOSE,
-                .text = "Whew! That was a jolt!\\n",
-            },
-            {
-                .type = TRMSG_AFTER,
-                .text = "I was going to dazzle you with my prize\\nPokémon. But your prowess\\felectrified me!\\n",
-            },
-            {
-                .type = TRMSG_PHONE_REMATCH_INTRO,
-                .text = "Yo! I’ve been waiting!\\r",
-            },
-        },
-    },
-
-    [8] = {
-        .name = "Joey",
+        .name = "Abe",
         .data = {
             .trainerType = TRAINER_DATA_TYPE_NOTHING,
             .trainerClass = TRAINERCLASS_YOUNGSTER,
@@ -316,38 +161,164 @@ const TrainerData sTrainerData[] = {
         },
         .party = {
             {
-                .ivs = 0,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 4,
-                .species = SPECIES_RATTATA,
+                .ivs = 10,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_HIDDEN,
+                .level = 3,
+                .species = SPECIES_HOOTHOOT,
+                .ballSeal = 0,
+            },
+            {
+                .ivs = 10,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_HIDDEN,
+                .level = 3,
+                .species = SPECIES_SENTRET,
                 .ballSeal = 0,
             },
         },
         .text = {
             {
                 .type = TRMSG_INTRO,
-                .text = "I just lost, so I’m trying to find\\nmore Pokémon.\\rWait! You look weak! Come on,\\nlet’s battle!\\r",
+                .text = "I just caught these Pokémon! Wanna see\\nhow strong they are?\\r",
             },
             {
                 .type = TRMSG_LOSE,
-                .text = "Oh...\\nI’m out of Pokémon that can fight.\\n",
+                .text = "Whoa… guess I’ve still got a lot to\\nlearn.\\n",
             },
             {
                 .type = TRMSG_AFTER,
-                .text = "I knew it--if you don’t have many\\nPokémon, battles are harder!\\fI need to catch more Pokémon!\\n",
+                .text = "Losing’s part of training, right?\\nThat’s what my mom says!\\n",
+            },
+        },
+    },
+
+    [6] = {
+        .name = "Louella",
+        .data = {
+            .trainerType = TRAINER_DATA_TYPE_NOTHING,
+            .trainerClass = TRAINERCLASS_PICNICKER,
+            .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
+            .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE | F_EXPERT_ATTACKS,
+            .battleType = SINGLE_BATTLE,
+        },
+        .party = {
+            {
+                .ivs = 0,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
+                .level = 3,
+                .species = SPECIES_SUNKERN,
+                .ballSeal = 0,
             },
             {
-                .type = TRMSG_PHONE_REMATCH_INTRO,
-                .text = "I’ve been waiting!\\nLet’s battle now!\\r",
+                .ivs = 0,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
+                .level = 5,
+                .species = SPECIES_WOOPER,
+                .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Battling is more fun when you’re out\\nenjoying nature!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Oh! I didn’t expect that...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I think my Pokémon still had fun, even\\nif we lost.\\n",
+            },
+        },
+    },
+
+    [7] = {
+        .name = "Gibson",
+        .data = {
+            .trainerType = TRAINER_DATA_TYPE_NOTHING,
+            .trainerClass = TRAINERCLASS_FISHERMAN,
+            .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
+            .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
+            .battleType = SINGLE_BATTLE,
+        },
+        .party = {
+            {
+                .ivs = 0,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
+                .level = 3,
+                .species = SPECIES_DEWPIDER,
+                .ballSeal = 0,
+            },
+            {
+                .ivs = 0,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_HIDDEN,
+                .level = 5,
+                .species = SPECIES_POLIWAG,
+                .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Reel ’em in, guys! Let’s see if you can\\nhandle my catch!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Looks like the big one got away...\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Patience is key-whether you’re fishing\\nor training.\\n",
+            },
+        },
+    },
+
+    [8] = {
+        .name = "Fernon",
+        .data = {
+            .trainerType = TRAINER_DATA_TYPE_NOTHING,
+            .trainerClass = TRAINERCLASS_CAMPER,
+            .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
+            .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
+            .battleType = SINGLE_BATTLE,
+        },
+        .party = {
+            {
+                .ivs = 0,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
+                .level = 5,
+                .species = SPECIES_HOPPIP,
+                .ballSeal = 0,
+            },
+            {
+                .ivs = 0,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
+                .level = 6,
+                .species = SPECIES_MAREEP,
+                .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Out here in the wild, it’s Pokémon\\nversus Pokémon!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Guess I wasn’t ready for that!\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "I’ll train harder tonight by the campfire\\n",
             },
         },
     },
 
     [9] = {
-        .name = "Elaine",
+        .name = "Indy",
         .data = {
             .trainerType = TRAINER_DATA_TYPE_NOTHING,
-            .trainerClass = TRAINERCLASS_SWIMMER_F,
+            .trainerClass = TRAINERCLASS_POKEFAN_M,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
             .battleType = SINGLE_BATTLE,
@@ -355,94 +326,95 @@ const TrainerData sTrainerData[] = {
         .party = {
             {
                 .ivs = 0,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_2,
-                .level = 21,
-                .species = SPECIES_STARYU,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_HIDDEN,
+                .level = 5,
+                .species = SPECIES_HAPPINY,
+                .ballSeal = 0,
+            },
+            {
+                .ivs = 0,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_HIDDEN,
+                .level = 7,
+                .species = SPECIES_TOGEPI,
+                .ballSeal = 0,
+            },
+            {
+                .ivs = 0,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_HIDDEN,
+                .level = 8,
+                .species = SPECIES_IGGLYBUFF,
                 .ballSeal = 0,
             },
         },
         .text = {
             {
                 .type = TRMSG_INTRO,
-                .text = "Are you going to Cianwood?\\rHow about a quick battle first?\\r",
+                .text = "My Pokémon are the cutest AND the\\nstrongest!\\r",
             },
             {
                 .type = TRMSG_LOSE,
-                .text = "I lost that one!\\n",
+                .text = "Oh no! Are you okay, sweetie?\\n",
             },
             {
                 .type = TRMSG_AFTER,
-                .text = "I’d say I’m a better swimmer than you.\\nYeah!\\n",
+                .text = "Win or lose, I love my Pokémon with all\\nmy heart.\\n",
             },
         },
     },
 
     [10] = {
-        .name = "Amy & Mimi",
+        .name = "Keila",
         .data = {
             .trainerType = TRAINER_DATA_TYPE_NOTHING,
             .trainerClass = TRAINERCLASS_TWINS,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = DOUBLE_BATTLE,
+            .battleType = SINGLE_BATTLE,
         },
         .party = {
             {
                 .ivs = 10,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_2,
-                .level = 10,
-                .species = SPECIES_SPINARAK,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_HIDDEN,
+                .level = 7,
+                .species = SPECIES_SLUGMA,
                 .ballSeal = 0,
             },
             {
                 .ivs = 10,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_2,
-                .level = 10,
-                .species = SPECIES_LEDYBA,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_HIDDEN,
+                .level = 9,
+                .species = SPECIES_PINECO,
+                .ballSeal = 0,
+            },
+            {
+                .ivs = 10,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_HIDDEN,
+                .level = 9,
+                .species = SPECIES_POLIWAG,
                 .ballSeal = 0,
             },
         },
         .text = {
             {
-                .type = TRMSG_DBL_INTRO_1,
-                .text = "Amy: Hey, are you challenging the\\nLeader? No way!\\r",
+                .type = TRMSG_INTRO,
+                .text = "A battle’s a great way to work up an appetite!\\r",
             },
             {
-                .type = TRMSG_DBL_LOSE_1,
-                .text = "Amy: Oh, goodness!",
+                .type = TRMSG_LOSE,
+                .text = "Guess I’ll need a snack after that...\\n",
             },
             {
-                .type = TRMSG_DBL_AFTER_1,
-                .text = "Amy: You’re really strong!",
-            },
-            {
-                .type = TRMSG_DBL_1POKE_1,
-                .text = "Amy: You have only one Pokémon?\\nThat’s kind of lonely...",
-            },
-            {
-                .type = TRMSG_DBL_INTRO_2,
-                .text = "Mimi: If you insist, we’ll be\\nyour opponents.\\r",
-            },
-            {
-                .type = TRMSG_DBL_LOSE_2,
-                .text = "Mimi: I’m feeling a bit dizzy...\\n",
-            },
-            {
-                .type = TRMSG_DBL_AFTER_2,
-                .text = "Mimi: Our bug Pokémon lost! Oh, what\\na shame.\\n",
-            },
-            {
-                .type = TRMSG_DBL_1POKE_2,
-                .text = "Mimi: It’s a little unfair to battle\\nsomeone who has only one Pokémon.\\n",
+                .type = TRMSG_AFTER,
+                .text = "You should rest your Pokémon too -\\nbattles can be tiring!\\n",
             },
         },
     },
 
     [11] = {
-        .name = "Mickey",
+        .name = "Simon",
         .data = {
             .trainerType = TRAINER_DATA_TYPE_NOTHING,
-            .trainerClass = TRAINERCLASS_KIMONO_GIRL,
+            .trainerClass = TRAINERCLASS_SWIMMER_M,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
             .battleType = SINGLE_BATTLE,
@@ -452,79 +424,106 @@ const TrainerData sTrainerData[] = {
                 .ivs = 0,
                 .abilitySlot = TRAINER_POKEMON_ABILITY_1,
                 .level = 20,
-                .species = SPECIES_SKIPLOOM,
+                .species = SPECIES_TENTACOOL,
                 .ballSeal = 0,
             },
             {
                 .ivs = 0,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_HIDDEN,
                 .level = 20,
-                .species = SPECIES_VULPIX,
-                .ballSeal = 0,
-            },
-            {
-                .ivs = 0,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 18,
-                .species = SPECIES_SKIPLOOM,
+                .species = SPECIES_TENTACOOL,
                 .ballSeal = 0,
             },
         },
     },
 
     [12] = {
-        .name = "Grunt",
+        .name = "Bernard",
         .data = {
             .trainerType = TRAINER_DATA_TYPE_NOTHING,
-            .trainerClass = TRAINERCLASS_TEAM_ROCKET,
+            .trainerClass = TRAINERCLASS_JOGGER,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
             .battleType = SINGLE_BATTLE,
         },
         .party = {
             {
-                .ivs = 30,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_2,
-                .level = 7,
-                .species = SPECIES_RATTATA,
+                .ivs = 0,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
+                .level = 9,
+                .species = SPECIES_SENTRET,
                 .ballSeal = 0,
             },
             {
-                .ivs = 30,
+                .ivs = 0,
                 .abilitySlot = TRAINER_POKEMON_ABILITY_1,
                 .level = 9,
-                .species = SPECIES_ZUBAT,
-                .ballSeal = 0,
-            },
-            {
-                .ivs = 30,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 9,
-                .species = SPECIES_ZUBAT,
+                .species = SPECIES_TYROGUE,
                 .ballSeal = 0,
             },
         },
         .text = {
             {
                 .type = TRMSG_INTRO,
-                .text = "Quit taking SlowpokeTails?\\rIf we listened to you, Team Rocket’s\\nrep would be ruined!\\r",
+                .text = "I train my Pokémon the same way I train\\nmy body - nonstop!\\r",
             },
             {
                 .type = TRMSG_LOSE,
-                .text = "Just...\\nToo strong...\\n",
+                .text = "Huff... guess I need more stamina...\\n",
             },
             {
                 .type = TRMSG_AFTER,
-                .text = "We need the money, but selling\\nSlowpokeTails?\\rIt’s tough being a Team Rocket Grunt!\\n",
+                .text = "Running clears the mind. You should try\\nit sometime!\\n",
             },
         },
     },
 
     [13] = {
+        .name = "Verda",
+        .data = {
+            .trainerType = TRAINER_DATA_TYPE_NOTHING,
+            .trainerClass = TRAINERCLASS_TUBER_F,
+            .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
+            .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
+            .battleType = SINGLE_BATTLE,
+        },
+        .party = {
+            {
+                .ivs = 10,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_HIDDEN,
+                .level = 8,
+                .species = SPECIES_HORSEA,
+                .ballSeal = 0,
+            },
+            {
+                .ivs = 10,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
+                .level = 10,
+                .species = SPECIES_REMORAID,
+                .ballSeal = 0,
+            },
+        },
+        .text = {
+            {
+                .type = TRMSG_INTRO,
+                .text = "Wanna battle? I’m not scared at all!\\r",
+            },
+            {
+                .type = TRMSG_LOSE,
+                .text = "Ehh?! I lost...?\\n",
+            },
+            {
+                .type = TRMSG_AFTER,
+                .text = "Next time, I’ll win! I promise!\\n",
+            },
+        },
+    },
+
+    [14] = {
         .name = "Grunt",
         .data = {
             .trainerType = TRAINER_DATA_TYPE_NOTHING,
-            .trainerClass = TRAINERCLASS_TEAM_ROCKET_F,
+            .trainerClass = TRAINERCLASS_KNIGHT_OF_QISARYA,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
             .battleType = SINGLE_BATTLE,
@@ -534,62 +533,14 @@ const TrainerData sTrainerData[] = {
                 .ivs = 30,
                 .abilitySlot = TRAINER_POKEMON_ABILITY_1,
                 .level = 9,
-                .species = SPECIES_ZUBAT,
+                .species = SPECIES_MAREEP,
                 .ballSeal = 0,
             },
             {
                 .ivs = 30,
                 .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 11,
-                .species = SPECIES_EKANS,
-                .ballSeal = 0,
-            },
-        },
-        .text = {
-            {
-                .type = TRMSG_INTRO,
-                .text = "Stop taking SlowpokeTails?\\rWhat?! You want us to disobey a direct\\norder from Executive Proton?\\rIf you want to stop us, you’ll have to\\ndefeat us all! Go ahead and try!\\r",
-            },
-            {
-                .type = TRMSG_LOSE,
-                .text = "You rotten brat!\\n",
-            },
-            {
-                .type = TRMSG_AFTER,
-                .text = "SlowpokeTails grow back fast!\\rBesides, it was an order from Proton,\\nso I’m more concerned about that!\\n",
-            },
-        },
-    },
-
-    [14] = {
-        .name = "Duncan",
-        .data = {
-            .trainerType = TRAINER_DATA_TYPE_NOTHING,
-            .trainerClass = TRAINERCLASS_BURGLAR,
-            .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
-            .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
-            .battleType = SINGLE_BATTLE,
-        },
-        .party = {
-            {
-                .ivs = 0,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 23,
-                .species = SPECIES_KOFFING,
-                .ballSeal = 0,
-            },
-            {
-                .ivs = 0,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 25,
-                .species = SPECIES_MAGMAR,
-                .ballSeal = 0,
-            },
-            {
-                .ivs = 0,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 23,
-                .species = SPECIES_KOFFING,
+                .level = 9,
+                .species = SPECIES_LEDYBA,
                 .ballSeal = 0,
             },
         },
@@ -610,10 +561,10 @@ const TrainerData sTrainerData[] = {
     },
 
     [15] = {
-        .name = "Otis",
+        .name = "Espa",
         .data = {
             .trainerType = TRAINER_DATA_TYPE_NOTHING,
-            .trainerClass = TRAINERCLASS_FIREBREATHER,
+            .trainerClass = TRAINERCLASS_SCHOOL_KID_F,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
             .battleType = SINGLE_BATTLE,
@@ -622,87 +573,95 @@ const TrainerData sTrainerData[] = {
             {
                 .ivs = 0,
                 .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 43,
-                .species = SPECIES_MAGMAR,
-                .ballSeal = 0,
-            },
-            {
-                .ivs = 0,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 40,
-                .species = SPECIES_WEEZING,
-                .ballSeal = 0,
-            },
-            {
-                .ivs = 0,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 47,
-                .species = SPECIES_CAMERUPT,
+                .level = 11,
+                .species = SPECIES_NATU,
                 .ballSeal = 0,
             },
         },
         .text = {
             {
                 .type = TRMSG_INTRO,
-                .text = "Ah!\\nThe weather’s as fine as ever.\\r",
+                .text = "Our dream with big sis Roba is finally\\nbecoming reality. I’ve studied Pokémon\\fbattles a lot. It's time to test my\\fknowledge!\\r",
             },
             {
                 .type = TRMSG_LOSE,
-                .text = "It’s sunny, but in my heart,\\nit’s rainy...\\n",
+                .text = "My predictions were off...\\n",
             },
             {
                 .type = TRMSG_AFTER,
-                .text = "When it rains, it’s hard to get fired up.\\nI just simmer...\\n",
+                .text = "Experience matters just as much as studying, I guess.\\n",
             },
         },
     },
 
     [16] = {
-        .name = "Simon",
+        .name = "Roba",
         .data = {
-            .trainerType = TRAINER_DATA_TYPE_NOTHING,
-            .trainerClass = TRAINERCLASS_SWIMMER_M,
+            .trainerType = TRAINER_DATA_TYPE_ITEMS | TRAINER_DATA_TYPE_MOVES | TRAINER_DATA_TYPE_ABILITY | TRAINER_DATA_TYPE_IV_EV_SET,
+            .trainerClass = TRAINERCLASS_LEADER_ROBA,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
-            .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE,
+            .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE | F_EVALUATE_ATTACKS,
             .battleType = SINGLE_BATTLE,
         },
         .party = {
             {
-                .ivs = 0,
+                .ivs = 50,
                 .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 20,
-                .species = SPECIES_TENTACOOL,
+                .level = 12,
+                .species = SPECIES_SLOWPOKE,
+                .item = ITEM_NONE,
+                .moves = { MOVE_WATER_GUN, MOVE_CONFUSION, MOVE_HIDDEN_POWER, MOVE_NONE },
+                .ability = ABILITY_OBLIVIOUS,
+                .setIvs = {30,31,31,31,30,31},
+                .setEvs = {0,0,0,0,0,0},
                 .ballSeal = 0,
             },
             {
-                .ivs = 0,
-                .abilitySlot = TRAINER_POKEMON_ABILITY_2,
-                .level = 20,
-                .species = SPECIES_TENTACOOL,
+                .ivs = 50,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
+                .level = 12,
+                .species = SPECIES_SMOOCHUM,
+                .item = ITEM_NONE,
+                .moves = { MOVE_POWDER_SNOW, MOVE_HIDDEN_POWER, MOVE_CONFUSION, MOVE_DISARMING_VOICE },
+                .ability = ABILITY_BOOMBOX,
+                .setIvs = {31,31,31,31,30,30},
+                .setEvs = {0,0,0,0,0,0},
+                .ballSeal = 0,
+            },
+            {
+                .ivs = 50,
+                .abilitySlot = TRAINER_POKEMON_ABILITY_1,
+                .level = 14,
+                .species = SPECIES_UNOWN,
+                .item = ITEM_NONE,
+                .moves = { MOVE_CONFUSION, MOVE_HIDDEN_POWER, MOVE_NONE, MOVE_NONE },
+                .ability = ABILITY_LEVITATE,
+                .setIvs = {31,31,31,30,31,30},
+                .setEvs = {0,0,0,0,0,0},
                 .ballSeal = 0,
             },
         },
         .text = {
             {
-                .type = TRMSG_INTRO,
-                .text = "You have to warm up before going into\\nthe water.\\rThat’s basic.\\r",
+                .type = TRMSG_LAST_POKE,
+                .text = "Hehehe... Prepare for my ace!\\n",
+            },
+            {
+                .type = TRMSG_LAST_POKE_HALF,
+                .text = "In the future I see, I can still win!\\n",
             },
             {
                 .type = TRMSG_LOSE,
-                .text = "OK! I give up!\\n",
-            },
-            {
-                .type = TRMSG_AFTER,
-                .text = "Cianwood City is a good distance away\\nfrom here.\\n",
+                .text = "Hihi!\\nYour Pokémon are awesome!\\r...Huh? I'm out?\\n",
             },
         },
     },
 
     [17] = {
-        .name = "Kenji",
+        .name = "Pixie",
         .data = {
             .trainerType = TRAINER_DATA_TYPE_NOTHING,
-            .trainerClass = TRAINERCLASS_BLACK_BELT,
+            .trainerClass = TRAINERCLASS_FAIRY_LEADER,
             .items = { ITEM_NONE, ITEM_NONE, ITEM_NONE, ITEM_NONE },
             .aiFlags = F_PRIORITIZE_SUPER_EFFECTIVE | F_PRIORITIZE_DAMAGE,
             .battleType = SINGLE_BATTLE,
@@ -711,8 +670,8 @@ const TrainerData sTrainerData[] = {
             {
                 .ivs = 30,
                 .abilitySlot = TRAINER_POKEMON_ABILITY_1,
-                .level = 28,
-                .species = SPECIES_MACHOKE,
+                .level = 1,
+                .species = SPECIES_FURRET,
                 .ballSeal = 0,
             },
         },

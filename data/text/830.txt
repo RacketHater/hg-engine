@@ -234,7 +234,7 @@ An item to be held by a Pokémon.\nIt’s a lens for scoping out weak points.\nI
 An item to be held by a Pokémon.\nIt is a special metallic film that\nboosts the power of Steel-type moves.
 An item to be held by a Pokémon.\nThe holder’s HP is slowly but steadily\nrestored throughout a battle.
 A very tough and inflexible scale.\nDragon-type Pokémon may be holding\nthis item when caught.
-An item to be held by Pikachu.\nIt’s a mysterious orb that boosts\nPikachu’s Attack and Sp. Atk stats.
+An orb emitting mysterious light.\nBoosts Pikachu’s, Pichu’s and\nRaichu’s Atk and Sp. Atk. stats.
 An item to be held by a Pokémon.\nIt’s a loose, silky sand that boosts\nthe power of the Ground-type moves.
 An item to be held by a Pokémon.\nIt’s a durable stone that boosts\nthe power of Rock-type moves.
 An item to be held by a Pokémon.\nIt’s a seed imbued with life-force that\nboosts the power of Grass-type moves.

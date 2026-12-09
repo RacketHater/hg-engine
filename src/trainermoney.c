@@ -148,5 +148,10 @@ struct TrainerMoney PrizeMoney[] = // 0x34C04 in Overlay 12; 2 bytes for trainer
         { .class = TRAINERCLASS_LEADER_CANDICE, .multiplier = 30 },
         { .class = TRAINERCLASS_LEADER_VOLKNER, .multiplier = 30 },
         { .class = TRAINERCLASS_CHAMPION_CYNTHIA, .multiplier = 50 },
+        //  new entries
+        { .class = TRAINERCLASS_FAIRY_LEADER, .multiplier = 30 },
+        { .class = TRAINERCLASS_KNIGHT_OF_QISARYA, .multiplier = 10 },
+        { .class = TRAINERCLASS_LEADER_ROBA, .multiplier = 30 },
+        { .class = TRAINERCLASS_RIVAL_NEW, .multiplier = 16 },
     };
 #endif // EXPAND_TRAINER_PRIZE_MONEY
