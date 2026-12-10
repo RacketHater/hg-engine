@@ -136,3 +136,7 @@ a ₧₦ Trainer
 a ₧₦ Trainer
 a ₧₦ Trainer
 a ₧₦ Trainer
+a Fry Leader
+a Qisrya Grunt
+a Leader
+a Rival
